@@ -1,6 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[cod]
+*.py[codz]
 *$py.class
 
 # C extensions
@@ -114,7 +114,6 @@ ipython_config.py
 #   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
 #pdm.lock
 #pdm.toml
-.pdm.toml
 .pdm-python
 .pdm-build/
 
@@ -144,7 +143,6 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-new_env/
 
 # Spyder project settings
 .spyderproject
@@ -207,8 +205,3 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
-
-
-.DS_Store
-
-unsloth.Q4_K_M.gguf

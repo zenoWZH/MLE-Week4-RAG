@@ -1,59 +1,40 @@
+# Week 4: RAG with arXiv Papers
 
-# Week 4: Retrieval-Augmented Generation (RAG)
+**Machine Learning Engineer in Generative AI Era - Professional Homework Repository**
 
-Welcome to **Week 4** of the Machine Learning Engineer in the Generative AI Era series!  
-This week, you’ll learn how to supercharge LLMs with *real-time retrieval* over your own documents—making your agent fact-grounded, up-to-date, and actually useful for research.
-
----
-
-## 📝 Lecture Themes
-
-- What is RAG?  
-  Retrieval-Augmented Generation combines the reasoning/generation power of LLMs with real-world data sources.
-- Why RAG?  
-  - LLMs can hallucinate or be out-of-date; RAG lets your model *cite* your actual docs or knowledge base.
-  - It’s the engine for nearly all modern AI copilots and research agents.
-- The RAG Pipeline:  
-  - **Embedding:** Convert your documents to dense vector representations.
-  - **Indexing:** Store vectors in a fast vector database for similarity search.
-  - **Retrieval:** Find the most relevant snippets given a question.
-  - **Generation:** Augment LLM’s answer with retrieved info (citations, quotes).
-- Key concepts:  
-  - Embeddings (OpenAI, Hugging Face)
-  - Distance metrics (cosine, dot product, Euclidean, Manhattan)
-  - Tokenization, filtering, and chunking
-  - Vector databases (FAISS, Pinecone, Chroma)
-  - RAG/LLM integration (LangChain)
-  - Evaluation metrics for retrieval quality
+Build a production-ready RAG system for research paper retrieval and question answering.
 
 ---
 
-## 🖥️ Hands-On Project 4: Your Own RAG-Enabled Resume AI
+## 📋 Table of Contents
 
-**Goal:**  
-Turn your resume + portfolio into a mini research database and build an agent that can answer questions like "What tech did I use on Project X?" using real text from your docs—not just LLM guesses.
+- [Overview](#overview)
+- [Learning Objectives](#learning-objectives)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Repository Structure](#repository-structure)
+- [Assignment Structure](#assignment-structure)
+- [Deliverables](#deliverables)
+- [Grading Rubric](#grading-rubric)
+- [Getting Started](#getting-started)
+- [Resources](#resources)
 
-### Steps
+---
 
-1. **Prepare Your Data**  
-   - Use your resume (PDF, DOCX) and any supporting docs (portfolio, project notes).
-2. **Chunk Your Documents**  
-   - Use tools like LangChain’s `RecursiveCharacterTextSplitter` to break into ~500-word, 10% overlapping chunks.
-3. **Embed & Index**  
-   - Use OpenAI or Hugging Face embedding models to turn text chunks into vectors.
-   - Store in FAISS (local, fast, open source).
-4. **Build Your RAG Chain**  
-   - Use LangChain’s `RetrievalQA` to wire up your index to an LLM (OpenAI or your own vLLM server).
-   - Try both CPU and GPU-backed (vLLM + Hugging Face) versions.
-5. **Ask Questions!**  
-   - Examples:  
-     - “What Python projects has [Your Name] contributed to?”  
-     - “List my main technical skills and years of experience.”
-     - “Which projects included NLP or AI?”
-6. **Evaluate**  
-   - Try good, bad, and adversarial questions.
-   - Does the agent quote your docs, or make things up?
-   - How would you improve its accuracy or citations?
+## Overview
+
+### What You'll Build
+
+This week, you'll develop a complete RAG system with:
+- **arXiv Paper Collection** via API
+- **Text Extraction** from PDFs
+- **Chunking Strategy** for optimal retrieval
+- **Vector Embeddings** with sentence transformers
+- **FAISS Indexing** for fast similarity search
+- **LLM Integration** for answer generation
+- **Performance Evaluation** metrics
+
+### Why This Matters
 
 ### Resources
 

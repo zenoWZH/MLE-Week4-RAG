@@ -1,0 +1,41 @@
+# Week 4: RAG with arXiv Papers
+# Python 3.9+
+
+# arXiv API access
+arxiv>=2.1.0
+
+# PDF processing
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Embeddings
+sentence-transformers>=2.2.2
+torch>=2.1.0
+
+# Vector database
+faiss-cpu>=1.7.4
+# Use faiss-gpu if you have CUDA
+
+# Text processing
+nltk>=3.8.1
+spacy>=3.7.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.24.0
+
+# LLM integration
+transformers>=4.35.0
+
+# API framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.25.0
